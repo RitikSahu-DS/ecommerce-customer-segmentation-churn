@@ -1,5 +1,7 @@
 # E-Commerce Customer Segmentation & Churn Prediction Pipeline
 
+[![Live Dashboard](https://img.shields.io/badge/Streamlit-Live%20Dashboard-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://ecommerce-churn-radar.streamlit.app/)
+
 An end-to-end machine learning project that segments UK e-commerce customers using **RFM clustering** and predicts **90-day customer churn** via a strictly leak-free time-window split, **Tuned XGBoost**, **SHAP explainability**, and an interactive **Streamlit dashboard**.
 
 ## Key Business Impact
